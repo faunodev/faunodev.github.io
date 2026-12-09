@@ -2,12 +2,11 @@
   --bg-deep: #04071b;
   --bg-surface: #071329;
   --bg-card: rgba(9, 25, 49, 0.78);
-  --bg-card-hover: rgba(12, 34, 65, 0.9);
+  --bg-card-hover: rgba(12, 34, 65, 0.92);
   --border-subtle: rgba(0, 229, 255, 0.16);
   --border-strong: rgba(0, 229, 255, 0.36);
   --cyan: #00e5ff;
   --cyan-soft: #67f0ff;
-  --teal-glow: rgba(0, 229, 255, 0.14);
   --text-main: #f8fafc;
   --text-muted: #9eb3cc;
   --text-dim: #6f87a6;
@@ -57,7 +56,7 @@ a {
   z-index: 50;
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
-  background: rgba(4, 7, 27, 0.82);
+  background: rgba(4, 7, 27, 0.84);
   border-bottom: 1px solid rgba(255, 255, 255, 0.06);
 }
 
@@ -147,10 +146,31 @@ a {
   border-bottom: 1px solid rgba(255, 255, 255, 0.05);
 }
 
+.hero-subpage {
+  padding: 56px 0 46px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(0, 229, 255, 0.12), transparent 62%),
+    linear-gradient(180deg, rgba(7, 19, 41, 0.72) 0%, var(--bg-deep) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
 .hero-inner {
   max-width: 720px;
   margin: 0 auto;
   text-align: center;
+}
+
+.breadcrumb {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.86rem;
+  color: var(--text-dim);
+  margin-bottom: 20px;
+}
+
+.breadcrumb a:hover {
+  color: var(--cyan);
 }
 
 .eyebrow {
@@ -167,8 +187,9 @@ a {
   margin-bottom: 20px;
 }
 
-.hero h1 {
-  font-size: clamp(2.1rem, 4.5vw, 3.2rem);
+.hero h1,
+.hero-subpage h1 {
+  font-size: clamp(2.05rem, 4.4vw, 3.1rem);
   line-height: 1.15;
   letter-spacing: -0.03em;
   margin-bottom: 18px;
@@ -199,8 +220,14 @@ a {
   padding: 12px 22px;
   border-radius: 12px;
   font-weight: 600;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-sm {
+  padding: 9px 15px;
+  font-size: 0.88rem;
+  border-radius: 10px;
 }
 
 .btn-primary {
@@ -227,11 +254,11 @@ a {
 
 /* Sections */
 .section {
-  padding: 68px 0;
+  padding: 64px 0;
 }
 
 .section-head {
-  margin-bottom: 32px;
+  margin-bottom: 30px;
 }
 
 .section-head h2 {
@@ -244,7 +271,91 @@ a {
   color: var(--text-muted);
 }
 
-/* Featured Game Card */
+/* Multi-App Hub Grid */
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 22px;
+}
+
+.app-summary-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 20px;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.18s ease;
+}
+
+.app-summary-card:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-card-hover);
+  transform: translateY(-2px);
+}
+
+.app-summary-card.upcoming {
+  border-style: dashed;
+  border-color: rgba(255, 255, 255, 0.14);
+  background: rgba(7, 19, 41, 0.44);
+}
+
+.app-summary-card.upcoming:hover {
+  transform: none;
+  border-color: rgba(0, 229, 255, 0.28);
+}
+
+.app-summary-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 14px;
+}
+
+.app-icon-md {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  object-fit: cover;
+  flex-shrink: 0;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.45);
+}
+
+.app-placeholder-icon {
+  width: 72px;
+  height: 72px;
+  border-radius: 18px;
+  border: 1px dashed rgba(0, 229, 255, 0.35);
+  background: rgba(0, 229, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.app-summary-card h3 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.app-summary-desc {
+  color: var(--text-muted);
+  font-size: 0.94rem;
+}
+
+.app-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Detailed App Card (Per-App Page) */
 .game-card {
   background: var(--bg-card);
   border: 1px solid var(--border-subtle);
@@ -271,6 +382,7 @@ a {
   flex-shrink: 0;
 }
 
+.game-meta h2,
 .game-meta h3 {
   font-size: 1.55rem;
   margin-bottom: 6px;
@@ -280,11 +392,10 @@ a {
   display: flex;
   flex-wrap: wrap;
   gap: 8px;
-  margin-bottom: 10px;
 }
 
 .badge {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   font-weight: 600;
   color: var(--cyan-soft);
   background: rgba(0, 229, 255, 0.1);
@@ -385,7 +496,7 @@ a {
 
 /* Legal / Privacy Policy Page */
 .legal-wrap {
-  padding: 56px 0 80px;
+  padding: 48px 0 80px;
 }
 
 .legal-card {
@@ -438,6 +549,28 @@ a {
   text-underline-offset: 3px;
 }
 
+.policy-link-list {
+  display: grid;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.policy-link-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 18px;
+  background: rgba(4, 11, 29, 0.76);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.policy-link-item strong {
+  color: var(--text-main);
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid rgba(255, 255, 255, 0.07);
@@ -484,7 +617,8 @@ html[lang="tr"] [data-lang="en"] {
 
   .game-card,
   .legal-card,
-  .contact-card {
+  .contact-card,
+  .app-summary-card {
     padding: 22px;
   }
 
