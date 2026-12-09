@@ -1,0 +1,4 @@
+# AdMob Authorized Sellers (app-ads.txt) for faunodev
+# Canlı AdMob hesabından Yayıncı Kimliğinizi (pub-XXXXXXXXXXXXXXXX) aldıktan sonra
+# aşağıdaki satırın başındaki '#' işaretini kaldırıp kendi pub kimliğinizi yazın:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
