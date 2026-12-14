@@ -472,6 +472,36 @@ a {
   color: var(--text-muted);
 }
 
+/* Privacy CTA */
+.privacy-cta {
+  padding: 0 0 24px;
+}
+
+.privacy-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 28px 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.privacy-card h2 {
+  font-size: 1.35rem;
+  margin-bottom: 4px;
+}
+
+.privacy-card p {
+  color: var(--text-muted);
+}
+
+.privacy-cta + #contact {
+  padding-top: 0;
+}
+
 /* Support Banner */
 .contact-card {
   background: linear-gradient(135deg, rgba(0, 229, 255, 0.09), rgba(14, 165, 233, 0.04));
@@ -617,6 +647,7 @@ html[lang="tr"] [data-lang="en"] {
 
   .game-card,
   .legal-card,
+  .privacy-card,
   .contact-card,
   .app-summary-card {
     padding: 22px;
