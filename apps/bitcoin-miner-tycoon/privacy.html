@@ -66,7 +66,7 @@
           <span><strong data-lang="en">Developer / Publisher:</strong><strong data-lang="tr">Geliştirici / Yayıncı:</strong> faunodev</span>
           <span><strong data-lang="en">App:</strong><strong data-lang="tr">Uygulama:</strong> Bitcoin Miner Tycoon</span>
           <span><strong data-lang="en">Package:</strong><strong data-lang="tr">Paket:</strong> com.faunodev.bitcoinminertycoon</span>
-          <span><strong data-lang="en">Updated: December 19, 2026</strong><strong data-lang="tr">Güncelleme: 19 Aralık 2026</strong></span>
+          <span><strong data-lang="en">Updated: December 30, 2026</strong><strong data-lang="tr">Güncelleme: 30 Aralık 2026</strong></span>
           <span><strong data-lang="en">Contact:</strong><strong data-lang="tr">İletişim:</strong> <a href="mailto:faunodev.destek@gmail.com">faunodev.destek@gmail.com</a></span>
         </div>
 
@@ -95,19 +95,22 @@
             <li>
               <strong>Google Play Billing / Apple StoreKit (In-App Purchases):</strong> Optional permanent purchases (ad removal and VIP 2x income) and <em>Restore Purchases</em> / refund-verification checks are handled exclusively by Google Play or Apple. <strong>faunodev</strong> never receives card or banking credentials.
             </li>
+            <li>
+              <strong>Firebase Analytics &amp; Firebase Crashlytics (Google LLC):</strong> Used strictly to measure anonymous gameplay progression (e.g., room/rig milestones, crash stability, ad/purchase funnel balance) and diagnose application errors. Processes non-personal technical data such as app-instance identifiers, OS/device model, approximate country/region, crash stack traces, and in-game event metrics under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>. No personal identity, name, email, or account login is collected.
+            </li>
           </ul>
 
           <h2>3. Purposes &amp; Legal Bases (GDPR Art. 6 / KVKK Art. 5)</h2>
           <ul>
             <li><strong>Contract Performance (GDPR Art. 6(1)(b) / KVKK Art. 5(2)(c)):</strong> Executing, restoring, and validating optional in-app purchases via Google Play Billing / Apple StoreKit.</li>
-            <li><strong>Legitimate Interest (GDPR Art. 6(1)(f) / KVKK Art. 5(2)(f)):</strong> Preventing ad fraud and refund abuse, frequency-capping ads, diagnosing crashes/ANRs, and serving non-personalized ads where permitted.</li>
+            <li><strong>Legitimate Interest (GDPR Art. 6(1)(f) / KVKK Art. 5(2)(f)):</strong> Preventing ad fraud and refund abuse, frequency-capping ads, diagnosing crashes/ANRs via Firebase Crashlytics, measuring anonymous gameplay progression via Firebase Analytics, and serving non-personalized ads where permitted.</li>
             <li><strong>Explicit Consent (GDPR Art. 6(1)(a) / KVKK Art. 5(1) &amp; Art. 9):</strong> Personalized ad delivery via Google UMP (and ATT on iOS) in applicable regions, and optional OS notification permission.</li>
           </ul>
           <p>We never sell personal data to third parties or data brokers.</p>
 
           <h2>4. International Data Transfers (GDPR Ch. V / KVKK Art. 9)</h2>
           <p>
-            <strong>faunodev</strong> does not store or transfer personal data directly. However, because integrated SDKs are operated by <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing) and <strong>Apple Inc.</strong> (App Store/StoreKit), technical identifiers and diagnostic/billing verification signals processed automatically by those SDKs may be transferred to and stored on Google or Apple servers located outside Türkiye and the EEA (including the United States) under their respective privacy frameworks.
+            <strong>faunodev</strong> does not store or transfer personal data directly. However, because integrated SDKs are operated by <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing/Firebase) and <strong>Apple Inc.</strong> (App Store/StoreKit), technical identifiers and diagnostic/billing verification signals processed automatically by those SDKs may be transferred to and stored on Google or Apple servers located outside Türkiye and the EEA (including the United States) under their respective privacy frameworks.
           </p>
 
           <h2>5. Children's Privacy (Ages 13+) &amp; Fictional Disclaimer</h2>
@@ -152,19 +155,22 @@
             <li>
               <strong>Google Play Billing / Apple StoreKit (Uygulama İçi Satın Alma):</strong> Reklam kaldırma ve VIP 2x gelir ürünleri ile <em>Satın Alımları Geri Yükle</em> ve iade kontrolü işlemleri yalnızca Google Play veya Apple tarafından yürütülür. <strong>faunodev</strong> kredi kartı veya banka bilgilerinize asla erişmez.
             </li>
+            <li>
+              <strong>Firebase Analytics ve Firebase Crashlytics (Google LLC):</strong> Oyun içi ilerleme dengesini (örneğin oda/kasa aşamaları, reklam ve mağaza etkileşim akışları) anonim istatistiklerle ölçmek ve uygulama çökmelerini/hatalarını tespit etmek için kullanılır. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik ve Güvenlik</a> koşulları kapsamında yalnızca uygulama örneği kimliği, cihaz/OS modeli, yaklaşık bölge ve çökme yığın izi gibi kişisel kimlik içermeyen teknik veriler işlenir; ad, e-posta veya hesap verisi toplanmaz.
+            </li>
           </ul>
 
           <h2>3. İşleme Amaçları ve Hukuki Sebepler (KVKK m.5 / GDPR m.6)</h2>
           <ul>
             <li><strong>Sözleşmenin İfası (KVKK m.5/2-c):</strong> İsteğe bağlı satın alımların Google Play Billing / Apple StoreKit üzerinden yürütülmesi, doğrulanması ve geri yüklenmesi.</li>
-            <li><strong>Meşru Menfaat (KVKK m.5/2-f):</strong> Reklam ve iade suiistimalinin önlenmesi, gösterim sıklığı yönetimi, çökme/ANR analizi ve izin verilen kapsamda kişiselleştirilmemiş reklam gösterimi.</li>
+            <li><strong>Meşru Menfaat (KVKK m.5/2-f):</strong> Reklam ve iade suiistimalinin önlenmesi, gösterim sıklığı yönetimi, Firebase Crashlytics ile çökme/ANR analizi, Firebase Analytics ile anonim oyun dengesi ölçümü ve izin verilen kapsamda kişiselleştirilmemiş reklam gösterimi.</li>
             <li><strong>Açık Rıza (KVKK m.5/1 ve m.9):</strong> Kapsam dahilindeki bölgelerde Google UMP (iOS'ta ATT) ile kişiselleştirilmiş reklam onayı alınması ve isteğe bağlı bildirim izni.</li>
           </ul>
           <p>Kişisel verileriniz hiçbir şekilde satılmaz veya veri aracılarıyla paylaşılmaz.</p>
 
           <h2>4. Yurt Dışına Veri Aktarımı (KVKK m.9)</h2>
           <p>
-            <strong>faunodev</strong> sunucularında veri tutmadığından tarafımızca yurt dışı veri aktarımı yapılmaz. Ancak oyundaki reklam ve ödeme altyapısını sağlayan <strong>Google LLC</strong> ve <strong>Apple Inc.</strong>, kendi SDK'ları aracılığıyla otomatik işledikleri teknik tanımlayıcıları ve doğrulama sinyallerini başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki sunucularına aktarabilir ve kendi gizlilik politikaları çerçevesinde saklayabilir.
+            <strong>faunodev</strong> sunucularında veri tutmadığından tarafımızca yurt dışı veri aktarımı yapılmaz. Ancak oyundaki reklam, analitik ve ödeme altyapısını sağlayan <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing/Firebase) ve <strong>Apple Inc.</strong>, kendi SDK'ları aracılığıyla otomatik işledikleri teknik tanımlayıcıları ve doğrulama sinyallerini başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki sunucularına aktarabilir ve kendi gizlilik politikaları çerçevesinde saklayabilir.
           </p>
 
           <h2>5. Yaş Sınırı (13+) ve Kurgusal Simülasyon Bildirimi</h2>
