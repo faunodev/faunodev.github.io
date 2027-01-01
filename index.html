@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>faunodev — Independent Mobile Game &amp; App Studio</title>
   <meta name="description" content="faunodev builds polished mobile games and apps for Google Play and Apple App Store.">
-  <meta name="theme-color" content="#030714">
+  <meta name="theme-color" content="#06070a">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="faunodev — Independent Mobile Game &amp; App Studio">
@@ -14,7 +14,7 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" href="assets/faunodev-icon.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -98,11 +98,6 @@
                   <h3>Bitcoin Miner Tycoon</h3>
                   <div class="badges">
                     <span class="badge">Idle Simulation</span>
-                    <span class="badge badge-status-cyan">
-                      <span class="status-dot" aria-hidden="true"></span>
-                      <span data-lang="en">Live on Google Play</span>
-                      <span data-lang="tr">Google Play'de Yayında</span>
-                    </span>
                   </div>
                 </div>
               </div>
@@ -140,11 +135,6 @@
                       <span data-lang="en">Puzzle / Maze</span>
                       <span data-lang="tr">Bulmaca / Labirent</span>
                     </span>
-                    <span class="badge badge-status-cyan">
-                      <span class="status-dot" aria-hidden="true"></span>
-                      <span data-lang="en">Live on Google Play</span>
-                      <span data-lang="tr">Google Play'de Yayında</span>
-                    </span>
                   </div>
                 </div>
               </div>
@@ -181,11 +171,6 @@
                     <span class="badge">
                       <span data-lang="en">Cozy Fishing / Arcade</span>
                       <span data-lang="tr">Huzurlu Balıkçılık / Arcade</span>
-                    </span>
-                    <span class="badge badge-status-cyan">
-                      <span class="status-dot" aria-hidden="true"></span>
-                      <span data-lang="en">Live on Google Play</span>
-                      <span data-lang="tr">Google Play'de Yayında</span>
                     </span>
                   </div>
                 </div>
@@ -394,6 +379,14 @@
         const saved = localStorage.getItem('faunodev_lang');
         if (saved === 'tr' || saved === 'en') applyLang(saved);
       } catch (_) {}
+
+      document.querySelectorAll('.app-summary-card, .pillar-card').forEach(card => {
+        card.addEventListener('pointermove', e => {
+          const rect = card.getBoundingClientRect();
+          card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+          card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+        });
+      });
     })();
   </script>
 </body>
