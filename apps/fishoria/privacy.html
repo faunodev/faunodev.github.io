@@ -66,7 +66,7 @@
           <span><strong data-lang="en">Developer / Publisher:</strong><strong data-lang="tr">Geliştirici / Yayıncı:</strong> faunodev</span>
           <span><strong data-lang="en">App:</strong><strong data-lang="tr">Uygulama:</strong> Fishoria: Cozy Pixel Fishing</span>
           <span><strong data-lang="en">Package:</strong><strong data-lang="tr">Paket:</strong> com.faunodev.fishoria</span>
-          <span><strong data-lang="en">Updated: December 19, 2026</strong><strong data-lang="tr">Güncelleme: 19 Aralık 2026</strong></span>
+          <span><strong data-lang="en">Updated: January 1, 2027</strong><strong data-lang="tr">Güncelleme: 1 Ocak 2027</strong></span>
           <span><strong data-lang="en">Contact:</strong><strong data-lang="tr">İletişim:</strong> <a href="mailto:faunodev.destek@gmail.com">faunodev.destek@gmail.com</a></span>
         </div>
 
@@ -92,21 +92,24 @@
               <strong>Google AdMob &amp; Google User Messaging Platform (UMP):</strong> Serves periodic interstitial advertisements (<code>MaxAdContentRating = PG</code>) unless removed via purchase, and manages ad consent where legally required (such as the EEA and UK). Depending on your region and choices, Google AdMob may automatically process the Android Advertising ID (<code>AD_ID</code>) / iOS identifier, IP-based approximate location, device/OS metadata, ad interaction signals, and crash/performance diagnostics under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. If you decline consent, gameplay continues uninterrupted with non-personalized or limited ads.
             </li>
             <li>
-              <strong>Google Play Billing / Apple StoreKit (In-App Purchases):</strong> The optional permanent <em>Remove Ads</em> purchase (<code>com.faunodev.fishoria.remove_ads</code>) and <em>Restore Purchases</em> checks are processed solely by Google Play or Apple. <strong>faunodev</strong> never receives card or banking credentials.
+              <strong>Google Play Billing / Apple StoreKit (In-App Purchases):</strong> The optional permanent <em>Remove Ads</em> purchase (<code>com.faunodev.fishoria.remove_ads</code>) and <em>Restore Purchases</em> / refund-verification checks are processed solely by Google Play or Apple. <strong>faunodev</strong> never receives card or banking credentials.
+            </li>
+            <li>
+              <strong>Firebase Analytics &amp; Firebase Crashlytics (Google LLC):</strong> Used strictly to measure anonymous gameplay progression (e.g., rod upgrades, notable catches, ad/purchase funnel balance) and diagnose application crashes or errors. Processes non-personal technical data such as app-instance identifiers, OS/device model, approximate country/region, crash stack traces, and in-game event metrics under <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>. No personal identity, name, email, or account login is collected.
             </li>
           </ul>
 
           <h2>3. Purposes &amp; Legal Bases (GDPR Art. 6 / KVKK Art. 5)</h2>
           <ul>
             <li><strong>Contract Performance (GDPR Art. 6(1)(b) / KVKK Art. 5(2)(c)):</strong> Executing, validating, and restoring optional in-app purchases via Google Play Billing / Apple StoreKit.</li>
-            <li><strong>Legitimate Interest (GDPR Art. 6(1)(f) / KVKK Art. 5(2)(f)):</strong> Preventing ad fraud and unauthorized tampering, frequency-capping ads, diagnosing technical crashes/ANRs, and serving non-personalized ads where permitted.</li>
+            <li><strong>Legitimate Interest (GDPR Art. 6(1)(f) / KVKK Art. 5(2)(f)):</strong> Preventing ad fraud and refund abuse, frequency-capping ads, diagnosing technical crashes/ANRs via Firebase Crashlytics, measuring anonymous gameplay balance via Firebase Analytics, and serving non-personalized ads where permitted.</li>
             <li><strong>Explicit Consent (GDPR Art. 6(1)(a) / KVKK Art. 5(1) &amp; Art. 9):</strong> Personalized ad delivery via Google UMP (and ATT on iOS) in applicable regions.</li>
           </ul>
           <p>We never sell personal data to third parties or data brokers.</p>
 
           <h2>4. International Data Transfers (GDPR Ch. V / KVKK Art. 9)</h2>
           <p>
-            <strong>faunodev</strong> does not store or transfer personal data directly. However, because integrated SDKs are operated by <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing) and <strong>Apple Inc.</strong> (App Store/StoreKit), technical identifiers and diagnostic/billing signals processed automatically by those SDKs may be transferred to and stored on Google or Apple servers located outside Türkiye and the EEA (including the United States) under their respective privacy frameworks.
+            <strong>faunodev</strong> does not store or transfer personal data directly. However, because integrated SDKs are operated by <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing/Firebase) and <strong>Apple Inc.</strong> (App Store/StoreKit), technical identifiers and diagnostic/billing signals processed automatically by those SDKs may be transferred to and stored on Google or Apple servers located outside Türkiye and the EEA (including the United States) under their respective privacy frameworks.
           </p>
 
           <h2>5. Children's Privacy (Intended for Ages 13+)</h2>
@@ -147,21 +150,24 @@
               <strong>Google AdMob ve Google UMP (User Messaging Platform):</strong> Reklam kaldırma satın alınmadığı sürece belirli aralıklarla tam ekran geçiş reklamları göstermek (<code>MaxAdContentRating = PG</code>) ve hukuken gereken bölgelerde (örneğin AEA/Birleşik Krallık) onay tercihlerini yönetmek için kullanılır. Bölgenize ve tercihlerinize göre Google AdMob; Reklam Kimliği (<code>AD_ID</code> / iOS kimliği), IP tabanlı yaklaşık konum, cihaz/OS bilgisi, reklam etkileşimleri ve çökme/performans tanılarını <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> kapsamında otomatik işleyebilir. Onay verilmese bile oyun kapanmaz; kişiselleştirilmemiş veya sınırlı reklamlarla devam eder.
             </li>
             <li>
-              <strong>Google Play Billing / Apple StoreKit (Uygulama İçi Satın Alma):</strong> Tek seferlik <em>Reklamları Kaldır</em> (<code>com.faunodev.fishoria.remove_ads</code>) satın alımı ve <em>Satın Alımları Geri Yükle</em> doğrulamaları yalnızca Google Play veya Apple tarafından yürütülür. <strong>faunodev</strong> kredi kartı veya banka bilgilerinize asla erişmez.
+              <strong>Google Play Billing / Apple StoreKit (Uygulama İçi Satın Alma):</strong> Tek seferlik <em>Reklamları Kaldır</em> (<code>com.faunodev.fishoria.remove_ads</code>) satın alımı ve <em>Satın Alımları Geri Yükle</em> / iade kontrolü işlemleri yalnızca Google Play veya Apple tarafından yürütülür. <strong>faunodev</strong> kredi kartı veya banka bilgilerinize asla erişmez.
+            </li>
+            <li>
+              <strong>Firebase Analytics ve Firebase Crashlytics (Google LLC):</strong> Oyun içi ilerleme dengesini (örneğin olta yükseltmeleri, yakalamalar, reklam ve satın alma akışları) anonim istatistiklerle ölçmek ve uygulama çökmelerini/hatalarını tespit etmek için kullanılır. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Gizlilik ve Güvenlik</a> koşulları kapsamında yalnızca uygulama örneği kimliği, cihaz/OS modeli, yaklaşık bölge ve çökme yığın izi gibi kişisel kimlik içermeyen teknik veriler işlenir; ad, e-posta veya hesap verisi toplanmaz.
             </li>
           </ul>
 
           <h2>3. İşleme Amaçları ve Hukuki Sebepler (KVKK m.5 / GDPR m.6)</h2>
           <ul>
             <li><strong>Sözleşmenin İfası (KVKK m.5/2-c):</strong> İsteğe bağlı satın alımların Google Play Billing / Apple StoreKit üzerinden yürütülmesi, doğrulanması ve geri yüklenmesi.</li>
-            <li><strong>Meşru Menfaat (KVKK m.5/2-f):</strong> Reklam suistimalinin önlenmesi, reklam sıklığı yönetimi, çökme/ANR analizi ve izin verilen kapsamda kişiselleştirilmemiş reklam gösterimi.</li>
+            <li><strong>Meşru Menfaat (KVKK m.5/2-f):</strong> Reklam ve iade suiistimalinin önlenmesi, reklam sıklığı yönetimi, Firebase Crashlytics ile çökme/ANR analizi, Firebase Analytics ile anonim oyun dengesi ölçümü ve izin verilen kapsamda kişiselleştirilmemiş reklam gösterimi.</li>
             <li><strong>Açık Rıza (KVKK m.5/1 ve m.9):</strong> Kapsam dahilindeki bölgelerde Google UMP (iOS'ta ATT) ile kişiselleştirilmiş reklam onayı alınması.</li>
           </ul>
           <p>Kişisel verileriniz hiçbir şekilde satılmaz veya veri aracılarıyla paylaşılmaz.</p>
 
           <h2>4. Yurt Dışına Veri Aktarımı (KVKK m.9)</h2>
           <p>
-            <strong>faunodev</strong> sunucularında veri tutmadığından tarafımızca yurt dışı veri aktarımı yapılmaz. Ancak oyundaki reklam ve ödeme altyapısını sağlayan <strong>Google LLC</strong> ve <strong>Apple Inc.</strong>, kendi SDK'ları aracılığıyla otomatik işledikleri teknik tanımlayıcıları ve doğrulama sinyallerini başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki sunucularına aktarabilir ve kendi gizlilik politikaları çerçevesinde saklayabilir.
+            <strong>faunodev</strong> sunucularında veri tutmadığından tarafımızca yurt dışı veri aktarımı yapılmaz. Ancak oyundaki reklam, analitik ve ödeme altyapısını sağlayan <strong>Google LLC</strong> (AdMob/UMP/Google Play Billing/Firebase) ve <strong>Apple Inc.</strong>, kendi SDK'ları aracılığıyla otomatik işledikleri teknik tanımlayıcıları ve doğrulama sinyallerini başta Amerika Birleşik Devletleri olmak üzere yurt dışındaki sunucularına aktarabilir ve kendi gizlilik politikaları çerçevesinde saklayabilir.
           </p>
 
           <h2>5. Çocukların Gizliliği (13+ Yaş Hedef Kitle)</h2>
