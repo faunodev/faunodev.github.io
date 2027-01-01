@@ -538,6 +538,20 @@ code {
   border-color: rgba(0, 229, 255, 0.35);
 }
 
+.app-summary-card.upcoming-yds {
+  border-style: dashed;
+  border-color: rgba(238, 90, 82, 0.32);
+  background:
+    radial-gradient(ellipse 65% 45% at 15% 0%, rgba(238, 90, 82, 0.11), transparent 65%),
+    var(--bg-surface);
+}
+.app-summary-card.upcoming-yds:hover {
+  border-color: rgba(238, 90, 82, 0.55);
+}
+.app-summary-card.upcoming-yds .app-icon-md {
+  box-shadow: 0 10px 26px rgba(238, 90, 82, 0.24);
+}
+
 .app-summary-top {
   position: relative;
   z-index: 1;
